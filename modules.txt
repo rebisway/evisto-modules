@@ -1,0 +1,3 @@
+# Modules of Evisto. One line each: name version protocol system path
+# The path is that of the package in this repository; its signature is beside it (".sig").
+sqlite 1.0.0 1 win64 releases/download/sqlite-1.0.0/evisto-module-sqlite-win64.zip
